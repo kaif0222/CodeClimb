@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Local question bank source and generated import files
+/python_mcqs_3000.jsonl
+/validation_report.md
+/.question-import/

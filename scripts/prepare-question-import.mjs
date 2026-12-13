@@ -15,7 +15,7 @@ const EXPECTED_DIFFICULTIES = {
 const EXPECTED_TYPES = new Set(["concept", "code_trace", "debugging", "application", "complexity"]);
 const OPTION_KEYS = ["A", "B", "C", "D"];
 const sourcePath = process.argv[2];
-const outputDir = path.resolve(process.argv[3] ?? path.join(process.cwd(), "..", "question-import"));
+const outputDir = path.resolve(process.argv[3] ?? path.join(process.cwd(), ".question-import"));
 
 if (!sourcePath) {
   console.error("Usage: node scripts/prepare-question-import.mjs <questions.jsonl> [output-directory]");
